@@ -1,0 +1,116 @@
+{
+  "header": {
+    "home": "Home",
+    "features": "Features",
+    "plans": "Plans",
+    "subscribe": "Subscribe Now",
+    "navAria": "Main navigation"
+  },
+  "hero": {
+    "badge": "The future of the internet is here",
+    "title1": "Steady speed",
+    "title2": "Instant response",
+    "title3": "Unlimited performance",
+    "subtitle": "Infrastructure built to push past speed limits. Enjoy a premium fiber experience with rock-solid stability.",
+    "ctaSubscribe": "Subscribe Now",
+    "more": "More",
+    "boost": "Launch",
+    "press": "Press",
+    "tooltip": "Press and hold to feel the speed",
+    "latency": "Latency",
+    "speed": "Speed",
+    "uptime": "Uptime"
+  },
+  "features": {
+    "badge": "Service you can count on",
+    "title": "Why is Prime Fiber the strongest?",
+    "subtitle1": "We designed our services to put you at ease — an advanced fiber network with real speed and high stability.",
+    "subtitle2": "With fast technical support and a smooth internet experience",
+    "list": [
+      { "title": "Low ping and high stability", "desc": "Gaming without lag or stutter." },
+      { "title": "Full network protection and security", "desc": "Safe browsing for the whole family." },
+      { "title": "Modern, stable fiber network", "desc": "Runs at full capacity with no downtime." },
+      { "title": "Full network control", "desc": "Manage devices and speed with ease." },
+      { "title": "4K and IPTV without buffering", "desc": "Stream and watch in top quality." },
+      { "title": "Strong coverage for the whole home", "desc": "Stable signal in every room." }
+    ]
+  },
+  "plans": {
+    "title": "Real fiber plans",
+    "titleHighlight": "with steady speeds",
+    "subtitle": "Real speeds • High stability • No buffering",
+    "popularBadge": "Most popular",
+    "monthlyPrice": "Monthly price",
+    "uploadReal": "Real upload {{upload}} Mbps",
+    "cta": "Subscribe Now",
+    "allInclude": "All plans include: professional installation, powerful router, fast tech support, high stability.",
+    "items": [
+      {
+        "name": "Fiber Lite",
+        "description": "Great start for browsing and learning",
+        "features": ["Powerful WiFi 6 router", "Quick installation within 48 hours", "Stable for browsing and streaming"]
+      },
+      {
+        "name": "Fiber Plus",
+        "description": "The balanced choice for families",
+        "features": ["Steady 500 Mbps speed", "High upload", "Ideal for gaming and streaming", "Fast tech support", "Best choice for home"]
+      },
+      {
+        "name": "Fiber Max",
+        "description": "Maximum speed, no limits",
+        "features": ["Real 1 Gbps speed", "Low ping for gaming", "Best for streaming and downloads", "Priority support", "For business and large homes"]
+      }
+    ]
+  },
+  "router": {
+    "badge": "Built for",
+    "badgeBrand": "Prime Fiber",
+    "title": "Prime Fiber WiFi 6 Router",
+    "subtitle": "If your speed is strong… your router has to be stronger.",
+    "pill1": "Strong connection",
+    "pill2": "Coverage for every room",
+    "pill3": "Fiber + 500 m² coverage",
+    "spec1Title": "Peak performance with 2.5G port",
+    "spec1Desc": "Pro 2.5Gbps port ready for 1 Gbps+ plans. Better stability under load and full use of your fiber. Not just a router… a power station for your network.",
+    "spec2Title": "Next-gen WiFi 6",
+    "spec2Desc": "Higher wireless speed, stronger coverage in every room, and stable connection even with many devices. Smooth performance for gaming, streaming, and work.",
+    "spec3Title": "Advanced protection",
+    "spec3Desc": "Smooth IPTV and Netflix, fast upload and download for large files, and stable performance all day.",
+    "spec4Title": "Security and full control",
+    "spec4Desc": "Advanced protection for your home network, full device control, separate guest network, and easy management via the app.",
+    "spec4Badge": "Full\ncontrol",
+    "altRouter": "Prime Pro router"
+  },
+  "footer": {
+    "customerService": "Customer service",
+    "email": "Email",
+    "copyright": "© 2026 Prime Fiber. All rights reserved.",
+    "madeWith": "Made with",
+    "madeWithSuffix": "for the future."
+  },
+  "subscribe": {
+    "title": "Join the Prime family",
+    "subtitleWithPlan": "You're one step away from activating the {{plan}} plan",
+    "subtitleGeneric": "Enter your details and we'll contact you to schedule installation",
+    "labelName": "Full name",
+    "placeholderName": "e.g. John Smith",
+    "labelPhone": "Phone number",
+    "placeholderPhone": "05X-XXXXXXX",
+    "labelAddress": "City / Area",
+    "placeholderAddress": "Enter your address...",
+    "submit": "Subscribe Now",
+    "sending": "Sending...",
+    "errorRateLimit": "Please wait a minute before sending another request",
+    "errorGeneric": "Something went wrong, try again later",
+    "errorNetwork": "Connection failed. Check your internet and try again",
+    "successTitle": "Request received successfully!",
+    "successMessage": "Sales will contact you within 24 hours to schedule installation.",
+    "backToSite": "Back to site",
+    "planNotSelected": "Not specified"
+  },
+  "seo": {
+    "title": "Prime Fiber | High-Speed Fiber Internet — Steady Speeds",
+    "description": "Fiber internet with steady speeds up to 1 Gbps. Lite, Plus & Max plans, WiFi 6 router, quick installation and support. Subscribe now.",
+    "skipToContent": "Skip to main content"
+  }
+}

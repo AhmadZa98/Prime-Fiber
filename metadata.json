@@ -1,0 +1,8 @@
+{
+  "name": "Prime Fiber Ultra",
+  "description": "A high-performance, futuristic landing page for an elite fiber optic internet provider, featuring advanced animations, interactive speed comparisons, and an AI-powered plan consultant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
